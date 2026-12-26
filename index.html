@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magical Journey</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%2305050a'/%3E%3Ccircle cx='32' cy='32' r='16' fill='%23c8b6ff' opacity='0.35'/%3E%3Cpath d='M32 10 L36 28 L54 32 L36 36 L32 54 L28 36 L10 32 L28 28 Z' fill='%23f4efff'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <canvas id="flower-field-canvas" aria-hidden="true"></canvas>
+    <canvas id="face-sequence-canvas" aria-hidden="true"></canvas>
+
+    <div class="atmosphere-vignette" aria-hidden="true"></div>
+    <div class="atmosphere-grain" aria-hidden="true"></div>
+
+    <header class="site-nav">
+      <a href="#act-prologue" class="brand-mark" data-scroll-target="0">Magical Journey</a>
+      <nav class="chapter-nav" aria-label="Story chapters">
+        <button type="button" class="chapter-link is-active" data-scroll-progress="0">Prologue</button>
+        <button type="button" class="chapter-link" data-scroll-progress="0.34">Valley</button>
+        <button type="button" class="chapter-link" data-scroll-progress="0.66">Stillness</button>
+        <button type="button" class="chapter-link" data-scroll-progress="1">Awakening</button>
+      </nav>
+      <div class="journey-meter" aria-hidden="true">
+        <span class="journey-meter-label">00%</span>
+        <span class="journey-meter-track">
+          <span class="journey-meter-fill"></span>
+        </span>
+      </div>
+    </header>
+
+    <div class="awakening-overlay" aria-live="polite">
+      <div class="awakening-copy" id="awakening-copy">
+        <p class="story-eyebrow">Finale</p>
+        <h2 class="bookend-line final-line">Tonight, she opens her eyes.</h2>
+        <p class="story-whisper awakening-whisper">And the nocturnal valley answers in bloom.</p>
+      </div>
+    </div>
+
+    <main id="story-root" class="story-root">
+      <section id="act-prologue" class="story-act act-prologue">
+        <div class="act-sticky">
+          <div class="hero-stage">
+            <div id="eye-in-flower-mount" class="eye-flower-stage" aria-label="Interactive blooming flower with an eye"></div>
+            <div class="hero-copy">
+              <p class="story-eyebrow">Chapter I</p>
+              <h1 class="bookend-line hero-line">Close your eyes.</h1>
+              <p class="story-whisper">Descend into the luminous valley of midnight blooms.</p>
+            </div>
+          </div>
+          <div class="scroll-indicator" id="scroll-indicator">
+            <span class="scroll-indicator-text">Scroll to drift</span>
+            <span class="scroll-indicator-line"></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="act-valley" class="story-act act-interlude">
+        <div class="story-beat" data-beat="valley">
+          <p class="story-eyebrow">Chapter II</p>
+          <h2 class="interlude-line">Through the curved valley, ten thousand petals breathe as stars.</h2>
+        </div>
+      </section>
+
+      <section id="act-stillness" class="story-act act-interlude">
+        <div class="story-beat" data-beat="stillness">
+          <p class="story-eyebrow">Chapter III</p>
+          <h2 class="interlude-line">Keep them closed a moment longer, where dreamlight meets the dark.</h2>
+        </div>
+      </section>
+
+      <section id="act-awakening" class="story-act act-awakening" aria-hidden="true"></section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
